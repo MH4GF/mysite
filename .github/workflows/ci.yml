@@ -26,7 +26,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     container:
-      image: mcr.microsoft.com/playwright:v1.57.0-noble@sha256:3bed4b1a12f2338642f3d8cba28e291deef3c66bd4a964bbeb3e57bbff511dbd
+      image: mcr.microsoft.com/playwright:v1.66.0-noble@sha256:34fd38488e4367bb217f88795119f8f07eb2822ee8684d7f24d3430945319bbe
     env:
       # コンポーネントVRT (component-vrt プロジェクト) を有効化する。scripts/vrt.sh と同一 digest の
       # コンテナ内でのみ VRT=1 になるため、コミット済み基準画像と決定的に比較できる
